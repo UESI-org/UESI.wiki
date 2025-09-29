@@ -2,4 +2,4 @@
 
 Contact email: uesiorg@gmail.com
 
-(Written by [@rileyCloud](https://github.com/rileyCloud))
+[Written by [@rileyCloud](https://github.com/rileyCloud)]
