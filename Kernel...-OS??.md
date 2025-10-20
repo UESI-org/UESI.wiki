@@ -12,11 +12,12 @@ In UESI, as in many modern systems, the kernel is monolithic. A monolithic kerne
 
 Kernels are typically implemented in low-level programming languages to squeeze out performance and gain direct hardware control. The most common languages are:
 
-----------------------------------------------------------------
-| C    UESI, Linux, Windows, BSD, Minix, Apple’s XNU kernel    |
-| C++  Rarely written and ships in, Haiku, BeOS, Serenity OS   |
-| ASM  UNIX, other ASM kernel's                                |
----------------------------------------------------------------- 
+| Language | Example Use Cases |
+|----------|-----------------|
+| C        | UESI, Linux, Windows, BSD, Minix, Apple’s XNU kernel |
+| C++      | Rarely written; Haiku, BeOS, Serenity OS |
+| ASM      | UNIX, other ASM kernels |
+
 # The Operating System (OS)
 
 An operating system is the software layer that enables a computer to function. It provides essential services, including managing hardware resources, executing applications, and facilitating communication between software and hardware. Mostly layered between the user space and kernel space.
