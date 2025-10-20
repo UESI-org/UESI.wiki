@@ -26,4 +26,4 @@ Without an OS, a computer cannot operate effectively programs cannot run, device
 
 In short, the kernel is the heart of the OS, and the OS is the framework that provides both users and applications to interact with the hardware safely and efficiently, if the code is memory safe at least, which barely happens.
 
-## You CANNOT write memory safe C
+You CANNOT write memory safe C.
